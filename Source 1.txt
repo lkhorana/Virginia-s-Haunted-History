@@ -1,0 +1,5 @@
+Source 1:
+https://www.nps.gov/subjects/nationalregister/data-downloads.htm
+
+National Register of Historic Places Properties (up to 6/24/2025) Listed/Returned/Removed/eligible/ineligible/Approved/Accepted/Rejected
+A note on Everything spreadsheet: some properties are "resubmitted" these are counted multiple times - once for the original submission, then for each resubmission.

@@ -1,0 +1,1032 @@
+LocationID,State,County,"City "
+1,VIRGINIA,Alleghany,Selma
+2,VIRGINIA,Albemarle,Crossroads
+3,VIRGINIA,Bedford,Cifax
+4,VIRGINIA,Alleghany,Covington
+5,VIRGINIA,Nottoway,Nottoway
+6,VIRGINIA,Hanover,Glen Allen
+7,VIRGINIA,Shenandoah,Mount Jackson
+8,VIRGINIA,Fairfax,Herndon
+9,VIRGINIA,Prince George,Disputanta
+10,VIRGINIA,Gloucester,Belroi
+11,VIRGINIA,Galax,Galax (Independent City)
+12,VIRGINIA,Essex,Caret
+13,VIRGINIA,Carroll,Woodlawn
+14,VIRGINIA,Pittsylvania,Vernon Hill
+15,VIRGINIA,Loudoun,Leesburg
+16,VIRGINIA,Scott,Nickelville
+17,VIRGINIA,Montgomery,Pilot
+18,VIRGINIA,Augusta,Deerfield
+19,VIRGINIA,Botetourt,Springwood
+20,VIRGINIA,Bath,Deerfield
+21,VIRGINIA,Charlotte,Nathalie
+22,VIRGINIA,Caroline,Bowling Green
+23,VIRGINIA,Albemarle,Ivy
+24,VIRGINIA,Essex,Millers Tavern
+25,VIRGINIA,Orange,Montpelier Station
+26,VIRGINIA,Gloucester,White Marsh
+27,VIRGINIA,Montgomery,Prices Fork
+28,VIRGINIA,Albemarle,Powell Corner
+29,VIRGINIA,Caroline,Ruther Glen
+30,VIRGINIA,Shenandoah,Clary
+31,VIRGINIA,Culpeper,Lignum
+32,VIRGINIA,Lynchburg,City unavailable
+33,VIRGINIA,Nelson,Schuyler
+34,VIRGINIA,Suffolk,Suffolk (Independent City)
+35,VIRGINIA,Henry,Henry
+36,VIRGINIA,James City,Five Forks
+37,VIRGINIA,Augusta,Swoope
+38,VIRGINIA,Gloucester,Hayes
+39,VIRGINIA,King And Queen,Shacklefords
+40,VIRGINIA,King William,Tunstall
+41,VIRGINIA,Shenandoah,New Market
+42,VIRGINIA,Albemarle,Ednam
+43,VIRGINIA,Botetourt,Gala
+44,VIRGINIA,Amherst,Lynchburg
+45,VIRGINIA,Wise,Norton
+46,VIRGINIA,Augusta,Churchville
+47,VIRGINIA,Russell,Rosedale
+48,VIRGINIA,Rockbridge,Vesuvius
+49,VIRGINIA,Clarke,Berryville
+50,VIRGINIA,Arlington,Falls Church
+51,VIRGINIA,Stafford,Garrisonville
+52,VIRGINIA,Norfolk,Norfolk  (Independent City)
+53,VIRGINIA,Amherst,Clifford
+54,VIRGINIA,Lynchburg,Lynchburg
+55,VIRGINIA,Culpeper,Mitchells
+56,VIRGINIA,Charles City,Hopewell
+57,VIRGINIA," Suffolk",
+58,VIRGINIA,Prince William,Brentsville
+59,VIRGINIA,Wythe,Fort Chiswell
+60,VIRGINIA,Rockbridge,Raphine
+61,VIRGINIA,Essex,Champlain
+62,VIRGINIA,Henrico,Glen Allen
+63,VIRGINIA,Fauquier,Calverton
+64,VIRGINIA,Lancaster,Weems
+65,VIRGINIA,Fauquier,Upperville
+66,VIRGINIA,New Kent,New Kent (Courthouse)
+67,VIRGINIA,Albemarle,South Garden
+68,VIRGINIA,Augusta,Mt. Solon
+69,VIRGINIA,Northampton,Machipongo
+70,VIRGINIA,Powhatan,Fine Creek Mill
+71,VIRGINIA,Albemarle,Yancey Mills
+72,VIRGINIA,Mecklenburg,Buffalo Junction
+73,VIRGINIA,Martinsville,Martinsville (Independent City)
+74,VIRGINIA,Brunswick,Valentines
+75,VIRGINIA,Fairfax,Mason Neck
+76,VIRGINIA,Sussex,Grizzard
+77,VIRGINIA,Henry,Stuart
+78,VIRGINIA,Shenandoah,
+79,VIRGINIA,Craig,Newport
+80,VIRGINIA,Montgomery,Vicker
+81,VIRGINIA,Petersburg,Petersburg
+82,VIRGINIA,Winchester,Winchester (Independent City)
+83,VIRGINIA,Middlesex,Wilton
+84,VIRGINIA,Brunswick,Alberta
+85,VIRGINIA,Tazewell,Pocahontas and
+86,VIRGINIA,Fluvanna,Bremo Bluff
+87,VIRGINIA,Frederick,Gore
+88,VIRGINIA,Nelson,Wintergreen
+89,VIRGINIA,Prince William,Manassas Park
+90,VIRGINIA,Giles,Newport
+91,VIRGINIA,Buena Vista,Buena Vista (Independent City)
+92,VIRGINIA,Virginia Beach,Virginia Beach (Independent City)
+93,VIRGINIA,Northampton,Cheriton
+94,VIRGINIA,Culpeper,Stevensburg
+95,VIRGINIA,Fairfax,Falls Church
+96,VIRGINIA,Halifax,Nathalie
+97,VIRGINIA,Isle Of Wight,Raynor
+98,VIRGINIA,Hampton,Fort Monroe
+99,VIRGINIA,Brunswick,Meredithville
+100,VIRGINIA,Bedford,Thaxton
+101,VIRGINIA,Loudoun,Aldie
+102,VIRGINIA,Danville,Danville (independent City)
+103,VIRGINIA,Louisa,Bumpas
+104,VIRGINIA,Fairfax,Dranesville
+105,VIRGINIA,Orange,Gordonsville
+106,VIRGINIA,Accomack,Accomac
+107,VIRGINIA,Fauquier,Markham
+108,VIRGINIA,Clarke,Boyce
+109,VIRGINIA,Fluvanna,Palmyra
+110,VIRGINIA,Montgomery,Radford
+111,VIRGINIA,Carroll,Willis
+112,VIRGINIA,Charles City,Rustic
+113,VIRGINIA,Henry,Collinsville
+114,VIRGINIA,Alexandria,Alexandria
+115,VIRGINIA,Spotsylvania,Fredericksburg
+116,VIRGINIA,Suffolk,Chuckatuck (Independent City)
+117,VIRGINIA,Shenandoah,Quicksburg
+118,VIRGINIA,Orange,Fredericksburg
+119,VIRGINIA,Bath,Hot Springs
+120,VIRGINIA,Surry,Jamestown
+121,VIRGINIA,Northampton,Mockhorn Island
+122,VIRGINIA,Albemarle,Keene
+123,VIRGINIA,Albemarle,Free Union
+124,VIRGINIA,Petersburg,Petersburg (Independent City)
+125,VIRGINIA,Augusta,Stauton
+126,VIRGINIA,Virginia Beach,Virginia Beach
+127,VIRGINIA,Isle Of Wight,Smithfield
+128,VIRGINIA,Lancaster,Ottoman
+129,VIRGINIA,Surry,Cabin Point
+130,VIRGINIA,Wise,St. Paul
+131,VIRGINIA,Louisa,Gordonsville
+132,VIRGINIA,Westmoreland,Lerty
+133,VIRGINIA,Westmoreland,Colonial Beach
+134,VIRGINIA,Orange,Culpepper
+135,VIRGINIA,Prince George,Prince George
+136,VIRGINIA,Louisa,Bumpass
+137,VIRGINIA,Botetourt,Troutville
+138,VIRGINIA,Bath,Warm Springs
+139,VIRGINIA,Campbell,Concord
+140,VIRGINIA,King George,Ambar
+141,VIRGINIA,Alleghany,City unavailable
+142,VIRGINIA,Henry,Ridgeway
+143,VIRGINIA,Highland,McDowell
+144,VIRGINIA,Botetourt,Eagle Rock
+145,VIRGINIA,Hanover,Studley
+146,VIRGINIA,Amherst,Monroe
+147,VIRGINIA,Accomack,Tangier
+148,VIRGINIA,Scott,Nickelsville
+149,VIRGINIA,Orange,Unionville
+150,VIRGINIA,James City,Lightfoot
+151,VIRGINIA,Chesapeake,Chesapeake
+152,VIRGINIA,Gloucester,Naxera
+153,VIRGINIA,Amelia,Amelia Court House
+154,VIRGINIA,Powhatan,Fine Creek Mills
+155,VIRGINIA,Page,Salem
+156,VIRGINIA,Augusta,Mt. Meridian
+157,VIRGINIA,Patrick,Stuart
+158,VIRGINIA,Franklin,Penhook
+159,VIRGINIA,Northumberland,Kimarnock
+160,VIRGINIA,Albemarle,Earlysville
+161,VIRGINIA,Fredericksburg,Fredericksburg
+162,VIRGINIA,Nelson,Midway Mills
+163,VIRGINIA,Northampton,Eastville
+164,VIRGINIA,Richmond,Richmond (Independent City)
+165,VIRGINIA,Montgomery,New Ellett
+166,VIRGINIA,Scott,Dungannon
+167,VIRGINIA,Culpeper,Jeffersonton
+168,VIRGINIA,Halifax,Clover
+169,VIRGINIA,Franklin,Hardy
+170,VIRGINIA,Essex,Dunnsville
+171,VIRGINIA,Prince Edward,Briery
+172,VIRGINIA,Pittsylvania,Berry Hill
+173,VIRGINIA,Northumberland,Burgess
+174,VIRGINIA,Tazewell,Maiden Spring
+175,VIRGINIA,Spotsylvania,Glenora
+176,VIRGINIA,Augusta,Craigsville
+177,VIRGINIA,Caroline,Port Royal
+178,VIRGINIA,Scott,Scott
+179,VIRGINIA,Surry,Highgate
+180,VIRGINIA,Cumberland,Ca Ira
+181,VIRGINIA,Bedford,Montvale
+182,VIRGINIA,Patrick,Meadows of Dan
+183,VIRGINIA,Campbell,Lynchburg
+184,VIRGINIA,Albemarle,Cobham
+185,VIRGINIA,Brunswick,Broadnax
+186,VIRGINIA,Stafford,Fredricksburg
+187,VIRGINIA,York,Yorktown
+188,VIRGINIA,Mecklenburg,Eppes Fork
+189,VIRGINIA,Tazewell,Bluefield
+190,VIRGINIA,Gloucester,Selden
+191,VIRGINIA,Westmoreland,Hague
+192,VIRGINIA,Mecklenburg,LaCrosse
+193,VIRGINIA,Fredericksburg,Fredricksburg
+194,VIRGINIA,Roanoke,Roanoke County
+195,VIRGINIA,Manassas,Manassas
+196,VIRGINIA,Augusta,Fishersville
+197,VIRGINIA,Franklin,Callaway
+198,VIRGINIA,Rockingham,Linville
+199,VIRGINIA,Madison,Graves Mill
+200,VIRGINIA,Rockingham,Bridgewater
+201,VIRGINIA,Shenandoah,Mt. Jackson
+202,VIRGINIA,Prince William,Gainesville
+203,VIRGINIA,Lunenburg,Lunenburg Courthouse
+204,VIRGINIA,Chesterfield,Chester
+205,VIRGINIA,Lunenburg,Victoria
+206,VIRGINIA,Montgomery,Piedmont
+207,VIRGINIA,Albemarle,Scottsville
+208,VIRGINIA,Madison,Woodberry Forest
+209,VIRGINIA,Accomack,Davis Wharf
+210,VIRGINIA,Bristol,Bristol (Independent City)
+211,VIRGINIA,Fairfax,Triangle
+212,VIRGINIA,King George,King George
+213,VIRGINIA,Goochland,Manikan-Sabot
+214,VIRGINIA,Westmoreland,Westmoreland
+215,VIRGINIA,Accomack,Craddockville
+216,VIRGINIA,New Kent,New Kent; Quinton
+217,VIRGINIA,Page,
+218,VIRGINIA,Shenandoah,Orkney Springs
+219,VIRGINIA,Surry,Spring Grove
+220,VIRGINIA,Cumberland,Cumberland
+221,VIRGINIA,Colonial Heights,Colonial Heights (Independent city)
+222,VIRGINIA,Loudoun,Mountville
+223,VIRGINIA,Lancaster,Irvington
+224,VIRGINIA,Lee,Pennington Ga
+225,VIRGINIA,Essex,Tappahannock
+226,VIRGINIA,New Kent,New Kent (Court House)
+227,VIRGINIA,Northumberland,Lewisetta
+228,VIRGINIA,Madison,Nethers
+229,VIRGINIA,Albemarle,Advance Mills
+230,VIRGINIA,Lancaster,Lively
+231,VIRGINIA,Arlington,Arlington
+232,VIRGINIA,Prince William,Occoquan
+233,VIRGINIA,Hanover,Richmond
+234,VIRGINIA,Madison,Madison
+235,VIRGINIA,Albemarle,Esmont
+236,VIRGINIA,Chesterfield,Matoaca
+237,VIRGINIA,Powhatan,Powhatan
+238,VIRGINIA,Accomack,Assawoman
+239,VIRGINIA,Winchester,City unavailable
+240,VIRGINIA,Culpeper,Culpeper
+241,VIRGINIA,Essex,Dunbrooke
+242,VIRGINIA,Russell,Honaker
+243,VIRGINIA,Charlotte,Brookneal
+244,VIRGINIA,Accomack,Chincoteague
+245,VIRGINIA,Lee,Duffield
+246,VIRGINIA,Fairfax,Arlington
+247,VIRGINIA,Orange,Madison Mills
+248,VIRGINIA,Caroline,Oak Corner
+249,VIRGINIA,Hampton,Hampton
+250,VIRGINIA,Nelson,Shipman
+251,VIRGINIA,Albemarle,Keswick
+252,VIRGINIA,Patrick,Critz
+253,VIRGINIA,Westmoreland,Mount Holly
+254,VIRGINIA,Lynchburg,Lynchburg (Independent City)
+255,VIRGINIA,Charlotte,Saxe
+256,VIRGINIA,Shenandoah,Edinburg
+257,VIRGINIA,New Kent,New Kent
+258,VIRGINIA,Tazewell,Pocahontas
+259,VIRGINIA,Chesterfield,Richmond
+260,VIRGINIA,Middlesex,Deltaville
+261,VIRGINIA,Rappahannock,Castleton
+262,VIRGINIA,Charlottesville,Charlottesville (Independent City)
+263,VIRGINIA,Grayson,Galax
+264,VIRGINIA,Winchester,Winchester
+265,VIRGINIA,New Kent,Toano
+266,VIRGINIA,,
+267,VIRGINIA,Albemarle,Charlottesville (Independent City)
+268,VIRGINIA,Powhatan,Ballsville
+269,VIRGINIA,Wise,Pound
+270,VIRGINIA,Rockbridge,Fairfield
+271,VIRGINIA,Pulaski,Snowville
+272,VIRGINIA,Charles City,New Hope
+273,VIRGINIA,Henrico,Providence Forge
+274,VIRGINIA,King And Queen,St. Stephens Church
+275,VIRGINIA,Prince William,Gainsville
+276,VIRGINIA,Wythe,Austinville
+277,VIRGINIA,Bedford,Perrowville
+278,VIRGINIA,Amelia,Deatonville
+279,VIRGINIA,New Kent,Talleysville/Tunstall
+280,VIRGINIA,Rappahannock,Flint Hill
+281,VIRGINIA,King William,King William
+282,VIRGINIA,Lee,Keokee
+283,VIRGINIA,Shenandoah,Fort Valley
+284,VIRGINIA,Henry,Stanleytown
+285,VIRGINIA,King William,Studley
+286,VIRGINIA,Augusta,Spottswood
+287,VIRGINIA,Stafford,Falmouth
+288,VIRGINIA,Russell,Castlewood
+289,VIRGINIA,Augusta,Greenville
+290,VIRGINIA,New Kent,Providence Forge
+291,VIRGINIA,Augusta,Weyers Cave
+292,VIRGINIA,King George,Comorn
+293,VIRGINIA,Montgomery,Lafayette
+294,VIRGINIA,Halifax,Scottsburg
+295,VIRGINIA,Highland,Monterey
+296,VIRGINIA,Campbell,Rustburg
+297,VIRGINIA,Nelson,Afton
+298,VIRGINIA,Albemarle,Charlottesville
+299,VIRGINIA,Henry,Fieldale
+300,VIRGINIA,Pulaski,Pulaski
+301,VIRGINIA,," Virginia Beach"
+302,VIRGINIA,Albemarle,Simeon
+303,VIRGINIA,Prince George,Burrowsville
+304,VIRGINIA,Waynesboro,Waynesboro
+305,VIRGINIA,Stafford,Stafford
+306,VIRGINIA,Dickenson,Clintwood
+307,VIRGINIA,Bath,Millboro
+308,VIRGINIA,Montgomery,Christiansburg
+309,VIRGINIA,Greensville,Emporia
+310,VIRGINIA,York,Lackay
+311,VIRGINIA,Montgomery,Alleghany Springs
+312,VIRGINIA,Montgomery,Ironto
+313,VIRGINIA,Newport News,
+314,VIRGINIA,Fluvanna,Columbia
+315,VIRGINIA,Cumberland,Farmville
+316,VIRGINIA,Montgomery,Basham
+317,VIRGINIA,Goochland,Pemberton
+318,VIRGINIA,Page,Luray
+319,VIRGINIA,King George,King George Court House
+320,VIRGINIA,Surry,Surry
+321,VIRGINIA,King George,Sealston
+322,VIRGINIA,Charles City,Lamptie Hill
+323,VIRGINIA,Warren,Browntown
+324,VIRGINIA,Fauquier,Casanova
+325,VIRGINIA,Albemarle,Cismont
+326,VIRGINIA,Smyth,Konnarock
+327,VIRGINIA,Loudoun,Paeonian Springs
+328,VIRGINIA,Halifax,Brooklyn
+329,VIRGINIA,Nelson,Wingina
+330,VIRGINIA,Spotsylvania,Mineral
+331,VIRGINIA,Manassas,Manassas (Independent City)
+332,VIRGINIA,Albemarle,Boyd Tavern
+333,VIRGINIA,Charles City,Providence Forge
+334,VIRGINIA,Galax,Galax
+335,VIRGINIA,Loudoun,Leithtown
+336,VIRGINIA,Bath,Bacova
+337,VIRGINIA,King William,Enfield
+338,VIRGINIA,Bland,Rocky Gap
+339,VIRGINIA,Alleghany,Callaghan
+340,VIRGINIA,Frederick,Stephens City
+341,VIRGINIA,Mathews,Moon
+342,VIRGINIA,Westmoreland,Montross
+343,VIRGINIA,Williamsburg,Williamsburg
+344,VIRGINIA,Fairfax,Oakton
+345,VIRGINIA,Amelia,Chula
+346,VIRGINIA,Surry,Scotland
+347,VIRGINIA,Harrisonburg,Harrisonburg (Independent City)
+348,VIRGINIA,Lancaster,Merry Point
+349,VIRGINIA,Loudoun,Washington
+350,VIRGINIA,Fluvanna,Crofton
+351,VIRGINIA,Augusta,Summerdean
+352,VIRGINIA,Mathews,Hudgins
+353,VIRGINIA,Mecklenburg,South Hill
+354,VIRGINIA,Roanoke,Salem
+355,VIRGINIA,Henry,Spencer
+356,VIRGINIA,Albemarle,Millington
+357,VIRGINIA,Tazewell,Pounding Mill
+358,VIRGINIA,Staunton,City unavailable
+359,VIRGINIA,Greene,Dyke
+360,VIRGINIA,Nelson,Lovingston
+361,VIRGINIA,Rockingham,Singers Glen
+362,VIRGINIA,Prince William,Triangle
+363,VIRGINIA,Albemarle,North Garden
+364,VIRGINIA,Goochland,Hadensville
+365,VIRGINIA,Bedford,Bedford
+366,VIRGINIA,Henrico,Varina
+367,VIRGINIA,Chesterfield,Colonial Heights
+368,VIRGINIA,Staunton,Staunton (Independent City)
+369,VIRGINIA,Halifax,Alton
+370,VIRGINIA,Stafford,Brooke
+371,VIRGINIA,Rockingham,Harrisonburg
+372,VIRGINIA,Loudoun,Hamilton
+373,VIRGINIA,York,Williamsburg
+374,VIRGINIA,Spotsylvania,Guinea
+375,VIRGINIA,Accomack,City unavailable
+376,VIRGINIA,Fauquier,Paris
+377,VIRGINIA,Patrick,Fancy Gap
+378,VIRGINIA,Henrico,Highland Springs
+379,VIRGINIA,Nottoway,Crewe
+380,VIRGINIA,Prince Edward,Pamplin
+381,VIRGINIA,Prince William,Nokesville
+382,VIRGINIA,Page,Hamburg
+383,VIRGINIA,Accomack,Wachapreague
+384,VIRGINIA,Gloucester,Wicomico
+385,VIRGINIA,Westmoreland,Lyells
+386,VIRGINIA,Southampton,Capron
+387,VIRGINIA,Fauquier,Broad Run
+388,VIRGINIA,Frederick,Round Hill
+389,VIRGINIA,Grayson,Trout Dale
+390,VIRGINIA,Smyth,Marion
+391,VIRGINIA,Pulaski,Draper
+392,VIRGINIA,Frederick,Winchester
+393,VIRGINIA,Buchanan,Whitewood
+394,VIRGINIA,Fauquier,Bealeton
+395,VIRGINIA,Halifax,Omega
+396,VIRGINIA,Shenandoah,Woodstock
+397,VIRGINIA,Fairfax,Ft. Belvoir
+398,VIRGINIA,Prince William,Haymarket
+399,VIRGINIA,Prince William,Woodbridge
+400,VIRGINIA,Surry,Disputanta
+401,VIRGINIA,Augusta,Jolivue
+402,VIRGINIA,Isle Of Wight,Windsor
+403,VIRGINIA,Hanover,Hanover Court House
+404,VIRGINIA,Spotsylvania,Chancellor
+405,VIRGINIA,Buckingham,Buckingham
+406,VIRGINIA,Falls Church,Falls Church (Independent City)
+407,VIRGINIA,Pittsylvania,Cascade
+408,VIRGINIA,King George,Port Conway
+409,VIRGINIA,Loudoun,Waterford
+410,VIRGINIA,Greene,Free Union
+411,VIRGINIA,Washington,Glade Spring
+412,VIRGINIA,Scott,Maces Spring
+413,VIRGINIA,James City,Williamsburg
+414,VIRGINIA,Prince William,Greenwich
+415,VIRGINIA,Accomack,Greenbush
+416,VIRGINIA,Goochland,Rock Castle
+417,VIRGINIA,Northumberland,Heathsville
+418,VIRGINIA,King William,Mangohick
+419,VIRGINIA,Williamsburg,Williamsburg (Independent City)
+420,VIRGINIA,Louisa,Zion Crossroads
+421,VIRGINIA,Warren,Limeton
+422,VIRGINIA,Prince William,Quantico
+423,VIRGINIA,Greene,Stanardsville
+424,VIRGINIA,Fauquier,Little Georgetown
+425,VIRGINIA,Bland,Bland
+426,VIRGINIA,Fairfax,McLean
+427,VIRGINIA,Fauquier,Delaplane
+428,VIRGINIA,Halifax,Oak Level
+429,VIRGINIA,Albemarle,Dyke
+430,VIRGINIA,Botetourt,Gilmore Mills
+431,VIRGINIA,James City,Jamestown and
+432,VIRGINIA,Alleghany,Sweet Chalybeate
+433,VIRGINIA,Gloucester,Shacklefords
+434,VIRGINIA,Buckingham,Dillwyn
+435,VIRGINIA,Accomack,Mappsville
+436,VIRGINIA,Highland,Valley Center
+437,VIRGINIA,Shenandoah,Maurertown
+438,VIRGINIA,Rockingham,Timberville
+439,VIRGINIA,Accomack,Onancock
+440,VIRGINIA,Colonial Heights,Colonial Heights (Independent City)
+441,VIRGINIA,Sussex,Homeville
+442,VIRGINIA,Spotsylvania,
+443,VIRGINIA,Greensville,Cowie Corner
+444,VIRGINIA,Orange,Orange
+445,VIRGINIA,Page,Overall
+446,VIRGINIA,Washington,Meadowview
+447,VIRGINIA,Rappahannock,Laurel Mills
+448,VIRGINIA,Montgomery,Ellett
+449,VIRGINIA,Madison,Criglersville
+450,VIRGINIA,Fluvanna,Fork Union
+451,VIRGINIA,Fairfax,Fairfax (Independent City)
+452,VIRGINIA,Washington,Abingdon
+453,VIRGINIA,Fairfax,Chantilly
+454,VIRGINIA,Augusta,Stuarts Draft
+455,VIRGINIA,Southampton,Newsoms
+456,VIRGINIA,Danville,Danville (Independent City)
+457,VIRGINIA,Orange,Rapidan
+458,VIRGINIA,Caroline,Doswell
+459,VIRGINIA,Amherst,Madison Heights
+460,VIRGINIA,Southampton,Beales
+461,VIRGINIA,Smyth,Atkins
+462,VIRGINIA,Pulaski,Dublin
+463,VIRGINIA,Newport News,Newport News (Independent City)
+464,VIRGINIA,Shenandoah,Fishers Hill
+465,VIRGINIA,Mecklenburg,Nelson
+466,VIRGINIA,Accomack,Horntown
+467,VIRGINIA,Campbell,Evington
+468,VIRGINIA,Franklin,Hales Ford
+469,VIRGINIA,Augusta,Moscow
+470,VIRGINIA,Wise,Big Stone Gap
+471,VIRGINIA,Portsmouth,Portsmouth (Independent city)
+472,VIRGINIA,Grayson,Independence
+473,VIRGINIA,Fluvanna,Kents Store
+474,VIRGINIA,Southampton,Drewryville
+475,VIRGINIA,Frederick,Clear Brook
+476,VIRGINIA,Rockingham,Mt. Crawford
+477,VIRGINIA,Dinwiddie,McKenney
+478,VIRGINIA,Fauquier,Rectortown
+479,VIRGINIA,Richmond,Simons Corner
+480,VIRGINIA,Nelson,Nellysford
+481,VIRGINIA,Pittsylvania,Hurt
+482,VIRGINIA,Clarke,Millwood
+483,VIRGINIA,Fairfax,Fairfax
+484,VIRGINIA,Henrico,Tuckahoe
+485,VIRGINIA,Buchanan,Grundy
+486,VIRGINIA,Loudoun,Philomont
+487,VIRGINIA,Roanoke,Catawba
+488,VIRGINIA,Dinwiddie,Stoney Creek
+489,VIRGINIA,Sussex,Sussex
+490,VIRGINIA,Fauquier,New Baltimore
+491,VIRGINIA,Northampton,Kiptopke
+492,VIRGINIA,Hanover,Hanover
+493,VIRGINIA,Newport News,Newport News
+494,VIRGINIA,Northampton,Franktown
+495,VIRGINIA,Prince William,"Marine Corps Base, Quantico"
+496,VIRGINIA,Nelson,Arrington
+497,VIRGINIA,Fairfax,Manassas
+498,VIRGINIA,Louisa,Louisa
+499,VIRGINIA,Mecklenburg,La Crosse
+500,VIRGINIA,Washington,Emory
+501,VIRGINIA,Northampton,Capeville
+502,VIRGINIA,Hopewell,Hopewell
+503,VIRGINIA,Amherst,Amherst
+504,VIRGINIA,Tazewell,"Burke's Garden"
+505,VIRGINIA,Charles City,Ruthville
+506,VIRGINIA,Patrick,Woolwine
+507,VIRGINIA,Westmoreland,Monroe Hall
+508,VIRGINIA,Cumberland,Hamilton
+509,VIRGINIA,Franklin,Burnt Chimney
+510,VIRGINIA,Mathews,Poquoson East
+511,VIRGINIA,Spotsylvania,Spotsylvania Court House
+512,VIRGINIA,Sussex,Waverly
+513,VIRGINIA,Loudoun,City unavailable
+514,VIRGINIA,Wythe,Fosters Falls
+515,VIRGINIA,Wythe,Wytheville
+516,VIRGINIA,Westmoreland,Fredericksburg
+517,VIRGINIA,Alleghany,Falling Spring
+518,VIRGINIA,Montgomery,Brush Harbor
+519,VIRGINIA,Grayson,Fries
+520,VIRGINIA,Culpeper,Culpepper
+521,VIRGINIA,Richmond,Tappahannock
+522,VIRGINIA,Floyd,Floyd
+523,VIRGINIA,Fauquier,Orlean
+524,VIRGINIA,New Kent,Quinton
+525,VIRGINIA,Gloucester,Ordinary
+526,VIRGINIA,Botetourt,Buchanan
+527,VIRGINIA,Amelia,Amelia Courthouse
+528,VIRGINIA,Albemarle,Warren
+529,VIRGINIA,Richmond,Farnham
+530,VIRGINIA,Rockbridge,Mechanicsville
+531,VIRGINIA,Prince George,Spring Grove
+532,VIRGINIA,Harrisonburg,Harrisonburg (I)
+533,VIRGINIA,Smyth,Saltville
+534,VIRGINIA,Augusta,Cedar Green
+535,VIRGINIA,Charlottesville,Charlottesville
+536,VIRGINIA,Bristol,Bristol
+537,VIRGINIA,Culpeper,Brandy Station
+538,VIRGINIA,Accomack,Saxis
+539,VIRGINIA,Halifax,Harrisburg
+540,VIRGINIA,Rappahannock,Flint Hall
+541,VIRGINIA,Clarke,White Post
+542,VIRGINIA,Essex,Center Cross
+543,VIRGINIA,Dinwiddie,Carson
+544,VIRGINIA,Goochland,Manakin
+545,VIRGINIA,Henrico,Richmond (Independent City)
+546,VIRGINIA,New Kent,New Kent Courthouse
+547,VIRGINIA,Washington,Blackwell
+548,VIRGINIA,Wise,Appalachia
+549,VIRGINIA,Bedford,Bedford County
+550,VIRGINIA,Amherst,Elon
+551,VIRGINIA,Fauquier,The Plains
+552,VIRGINIA,Botetourt,Daleville
+553,VIRGINIA,Alleghany,Clifton Forge
+554,VIRGINIA,Floyd,Christiansburg
+555,VIRGINIA,Prince William,Aden
+556,VIRGINIA,Williamsburg,Williamsburg  (Independent City)
+557,VIRGINIA,Rockingham,Dayton
+558,VIRGINIA,Mathews,Williams
+559,VIRGINIA,Scott,Hiltons
+560,VIRGINIA,Charles City,Charles City
+561,VIRGINIA,Warren,Luray
+562,VIRGINIA,Middlesex,Hartfield
+563,VIRGINIA,Danville,Danville
+564,VIRGINIA,Covington,Covington (Independent City)
+565,VIRGINIA,Fairfax,Occuquan
+566,VIRGINIA,Hampton,Hampton City (Independent City)
+567,VIRGINIA,Powhatan,Manakin
+568,VIRGINIA,Amherst,Pedlar Mills
+569,VIRGINIA,Pulaski,Belspring
+570,VIRGINIA,Augusta,Middlebrook
+571,VIRGINIA,Rockingham,Luray
+572,VIRGINIA,Fauquier,Middleburg
+573,VIRGINIA,Franklin,Rocky Mount
+574,VIRGINIA,Henrico,Henrico
+575,VIRGINIA,Prince George,Hopewell
+576,VIRGINIA,Charlotte,Brocknel
+577,VIRGINIA,Franklin,Franklin (Independent City)
+578,VIRGINIA,Charlotte,Charlotte Court House
+579,VIRGINIA,Prince Edward,Redd Shop
+580,VIRGINIA,Goochland,Columbia
+581,VIRGINIA,Caroline,Rappahannock Academy
+582,VIRGINIA,Patrick,Ararat
+583,VIRGINIA,Rappahannock,Amissville
+584,VIRGINIA,Carroll,Fancy Gap
+585,VIRGINIA,Shenandoah,Quickburg
+586,VIRGINIA,Lee,Ewing
+587,VIRGINIA,Campbell,Kelly
+588,VIRGINIA,Caroline,Corbin
+589,VIRGINIA,King William,Falls
+590,VIRGINIA,Montgomery,Elliston
+591,VIRGINIA,Halifax,Sutherlin
+592,VIRGINIA,Prince William,Buckland
+593,VIRGINIA,Southampton,Courtland
+594,VIRGINIA,Mathews,New Point
+595,VIRGINIA,Hampton,Hampton (Independent City)
+596,VIRGINIA,Prince Edward,Farmville
+597,VIRGINIA,Northumberland,Smith Point
+598,VIRGINIA,Dinwiddie,McKenny
+599,VIRGINIA,Albemarle,Glendower
+600,VIRGINIA,Rockingham,Shenandoah
+601,VIRGINIA,Lancaster,Whitestone
+602,VIRGINIA,Fairfax,Colchester
+603,VIRGINIA,Augusta,Luray
+604,VIRGINIA,Fauquier,Sumerduck
+605,VIRGINIA,Chesterfield,Petersburg
+606,VIRGINIA,Richmond,Simonson
+607,VIRGINIA,King And Queen,King and Queen Courthouse
+608,VIRGINIA,Isle Of Wight,Isle of Wight
+609,VIRGINIA,Augusta,Waynesboro
+610,VIRGINIA,Augusta,Verona
+611,VIRGINIA,Augusta,Grottoes
+612,VIRGINIA,Alleghany,Millboro
+613,VIRGINIA,Northumberland,Callao
+614,VIRGINIA,King And Queen,Cumnor
+615,VIRGINIA,Buena Vista,Buena Vista
+616,VIRGINIA,Culpeper,Boston
+617,VIRGINIA,Rockingham,Edom
+618,VIRGINIA,Hanover,Ashland
+619,VIRGINIA,Tazewell,Boissevain
+620,VIRGINIA,Essex,Chance
+621,VIRGINIA,Goochland,Goochland
+622,VIRGINIA,Hanover,Montpelier
+623,VIRGINIA,Bedford,Goode
+624,VIRGINIA,Montgomery,Childress
+625,VIRGINIA,Nelson,Roseland
+626,VIRGINIA,Norfolk,Norfolk
+627,VIRGINIA,King George,Index
+628,VIRGINIA,Madison,Wolftown
+629,VIRGINIA,Chesapeake,Chesapeake (Independent city)
+630,VIRGINIA,Lancaster,Kilmarnock
+631,VIRGINIA,Frederick,Stephenson
+632,VIRGINIA,Charles City,Weyanoke
+633,VIRGINIA,Pittsylvania,Gretna
+634,VIRGINIA,Orange,Old Somerset
+635,VIRGINIA,King William,Lanesville
+636,VIRGINIA,Prince Edward,Green Bay
+637,VIRGINIA,Giles,Eggleston
+638,VIRGINIA,Fairfax,Manassas Park
+639,VIRGINIA,Fairfax,Floris
+640,VIRGINIA,Loudoun,Lincoln
+641,VIRGINIA,Tazewell,Tazewell
+642,VIRGINIA,Loudoun,Round Hill
+643,VIRGINIA,Pulaski,Newbern
+644,VIRGINIA,Bedford,Forest
+645,VIRGINIA,Augusta,New Hope
+646,VIRGINIA,Powhatan,Michaux
+647,VIRGINIA,Augusta,Fort Defiance
+648,VIRGINIA,Middlesex,Saluda
+649,VIRGINIA,Augusta,Crimora
+650,VIRGINIA,Page,Kyrat
+651,VIRGINIA,Pulaski,Radford
+652,VIRGINIA,Lunenburg,Chase City
+653,VIRGINIA,Orange,Orange Vicinity
+654,VIRGINIA,Loudoun,Bluemont
+655,VIRGINIA,King And Queen,Indian Neck
+656,VIRGINIA,Albemarle,Howardsville
+657,VIRGINIA,Mathews,Blakes
+658,VIRGINIA,Fauquier,Catlett
+659,VIRGINIA,Caroline,Woodford
+660,VIRGINIA,Frederick,Bartonville
+661,VIRGINIA,Amherst,Vesuvius
+662,VIRGINIA,Dinwiddie,Blackstone
+663,VIRGINIA,Lee,Rose Hill
+664,VIRGINIA,Augusta,Staunton
+665,VIRGINIA,Lexington,Lexington
+666,VIRGINIA,Amherst,Sweet Briar
+667,VIRGINIA,Rockingham,Port Republic
+668,VIRGINIA,Cumberland,Tamworth
+669,VIRGINIA,Campbell,Long Island
+670,VIRGINIA,Southampton,Boykins
+671,VIRGINIA,Louisa,Trevilians
+672,VIRGINIA,New Kent,Tunstall
+673,VIRGINIA,Louisa,Holly Grove
+674,VIRGINIA,Halifax,Halifax
+675,VIRGINIA,Wise,Coeburn
+676,VIRGINIA,Franklin,Glade Hill
+677,VIRGINIA,Bristol,City unavailable
+678,VIRGINIA,Loudoun,Lovettsville
+679,VIRGINIA,Arlington,City unavailable
+680,VIRGINIA,King And Queen,Shanghai
+681,VIRGINIA,King George,Weedonville
+682,VIRGINIA,Craig,Craig Springs
+683,VIRGINIA,Northumberland,Lottsburg
+684,VIRGINIA,Russell,Dante
+685,VIRGINIA,Spotsylvania,Spotsylvania
+686,VIRGINIA,Louisa,Gum Spring
+687,VIRGINIA,Roanoke,Roanoke (Independent City)
+688,VIRGINIA,Dinwiddie,Petersburg
+689,VIRGINIA,Loudoun,Taylorstown
+690,VIRGINIA,Charlotte,Red Oak
+691,VIRGINIA,Fauquier,Atoka
+692,VIRGINIA,Culpeper,"Raccoon's Ford"
+693,VIRGINIA,Fauquier,Warrenton
+694,VIRGINIA,Caroline,Fredericksburg
+695,VIRGINIA,Hanover,Doswell
+696,VIRGINIA,Tazewell,Cedar Bluff
+697,VIRGINIA,Rappahannock,Washington
+698,VIRGINIA,Page,Newport
+699,VIRGINIA,Stafford,Fredericksburg
+700,VIRGINIA,Cumberland,Cartersville
+701,VIRGINIA,Albemarle,Greenwood
+702,VIRGINIA,King And Queen,Bruington
+703,VIRGINIA,Rockbridge,Brownsburg
+704,VIRGINIA,Montgomery,Graysontown
+705,VIRGINIA,York,Newport News
+706,VIRGINIA,Loudoun,Unison
+707,VIRGINIA,Clarke,Bluemont
+708,VIRGINIA,Virginia Beach,Fort Story
+709,VIRGINIA,Fauquier,Remington
+710,VIRGINIA,Louisa,Mineral
+711,VIRGINIA,Isle Of Wight,Carrollton
+712,VIRGINIA,Carroll,Hillsville
+713,VIRGINIA,King And Queen,Walkerton
+714,VIRGINIA,Lee,City unavailable
+715,VIRGINIA,Augusta,Mt. Sidney
+716,VIRGINIA,Gloucester,Ware Neck
+717,VIRGINIA,Bedford,Leesville
+718,VIRGINIA,Mecklenburg,Baskerville
+719,VIRGINIA,Brunswick,White Plains
+720,VIRGINIA,James City,Jamestown
+721,VIRGINIA,Amherst,Gladstone
+722,VIRGINIA,Prince William,Dumfries
+723,VIRGINIA,Mathews,Mathews Court House
+724,VIRGINIA,Portsmouth,Portsmouth
+725,VIRGINIA,Loudoun,Atoka
+726,VIRGINIA,Madison,Orange
+727,VIRGINIA,Roanoke,Roanoke
+728,VIRGINIA,Fairfax,Fort Belvoir
+729,VIRGINIA,Lunenburg,Fort Mitchell
+730,VIRGINIA,Floyd,Willis
+731,VIRGINIA,Martinsville,Martinsville
+732,VIRGINIA,Botetourt,Glen Wilton
+733,VIRGINIA,Pittsylvania,Blairs
+734,VIRGINIA,King And Queen,Aylett
+735,VIRGINIA,Washington,Bristol
+736,VIRGINIA,Isle Of Wight,Rushmere
+737,VIRGINIA,Halifax,"Pace's"
+738,VIRGINIA,Prince George,Petersburg
+739,VIRGINIA,Westmoreland,Mt. Holly
+740,VIRGINIA,Goochland,Manakin-Sabot
+741,VIRGINIA,Henrico,Dutch Gap
+742,VIRGINIA,King William,West Point
+743,VIRGINIA,Charlottesville,Charlottesville  (Independent City)
+744,VIRGINIA,Shenandoah,Toms Brook
+745,VIRGINIA,Russell,Dickensonville
+746,VIRGINIA,Franklin,Boones Mill
+747,VIRGINIA,Chesterfield,Midlothian
+748,VIRGINIA,Henrico,City unavailable
+749,VIRGINIA,Page,Shenandoah
+750,VIRGINIA,Smyth,McMullin
+751,VIRGINIA,Isle Of Wight,Franklin
+752,VIRGINIA,Norfolk,Norfolk (Independent City)
+753,VIRGINIA,Franklin,Dickinson
+754,VIRGINIA,James City,Toano
+755,VIRGINIA,Russell,Lebanon
+756,VIRGINIA,Lexington,Lexington (Independent City)
+757,VIRGINIA,Loudoun,Purcellville
+758,VIRGINIA,Hanover,Mechanicsville
+759,VIRGINIA,Fairfax,Springfield
+760,VIRGINIA,Accomack,Pungoteague
+761,VIRGINIA,Bland,Ceres
+762,VIRGINIA,Montgomery,Riner
+763,VIRGINIA,Chesterfield,Winterpock
+764,VIRGINIA,Alexandria,Alexandria (Independent City)
+765,VIRGINIA,Albemarle,Covesville
+766,VIRGINIA,Accomack,Guilford
+767,VIRGINIA,Bedford,Lynchburg
+768,VIRGINIA,Northumberland,Wicomico Church
+769,VIRGINIA,Patrick,Spencer
+770,VIRGINIA,Russell,Cleveland
+771,VIRGINIA,Suffolk,Suffolk
+772,VIRGINIA,Montgomery,Yellow Sulphur
+773,VIRGINIA,Staunton,Staunton
+774,VIRGINIA,Appomattox,Appomattox
+775,VIRGINIA,Mecklenburg,Boydton
+776,VIRGINIA,Loudoun,Sterling
+777,VIRGINIA,Stafford,Hartwood
+778,VIRGINIA,Wise,Wise
+779,VIRGINIA,Spotsylvania,Massaponax
+780,VIRGINIA,Campbell,Forest
+781,VIRGINIA,Rockbridge,Middlebrook
+782,VIRGINIA,Botetourt,Fincastle
+783,VIRGINIA,Frederick,Middletown
+784,VIRGINIA,Alleghany,Greenwood
+785,VIRGINIA,Bath,Millboro Springs
+786,VIRGINIA,Fairfax,Clifton
+787,VIRGINIA,Montgomery,Shawsville
+788,VIRGINIA,Halifax,Randolph
+789,VIRGINIA,Warren,Middletown
+790,VIRGINIA,Chesapeake,Chesapeake (Independent City)
+791,VIRGINIA,Carroll,Laurel Fork
+792,VIRGINIA,Charles City,Holdcroft
+793,VIRGINIA,Augusta,Estaline Valley
+794,VIRGINIA,Prince Edward,Worsham
+795,VIRGINIA,Warren,Milldale
+796,VIRGINIA,Lancaster,Morattico
+797,VIRGINIA,Dinwiddie,Dinwiddie
+798,VIRGINIA,Pittsylvania,Altavista
+799,VIRGINIA,Rockbridge,"Steele's Tavern"
+800,VIRGINIA,Prince George,Garysville
+801,VIRGINIA,Westmoreland,Oak Grove
+802,VIRGINIA,James City,Croaker
+803,VIRGINIA,Gloucester,Gloucester
+804,VIRGINIA,Rockbridge,Goshen
+805,VIRGINIA,Frederick,Bartonsville
+806,VIRGINIA,Arlington,"Bailey's Crossroads"
+807,VIRGINIA,Albemarle,Crozet
+808,VIRGINIA,King William,Sweet Hall
+809,VIRGINIA,Buckingham,Gravel Hill
+810,VIRGINIA,Madison,Locust Dale
+811,VIRGINIA,Albemarle,Blenheim
+812,VIRGINIA,Craig,New Castle
+813,VIRGINIA,Albemarle,Browns Cove
+814,VIRGINIA,Culpeper,Rixeyville
+815,VIRGINIA,Mathews,Mathews
+816,VIRGINIA,Giles,Narrows
+817,VIRGINIA,Radford,Radford
+818,VIRGINIA,Lee,Jonesville
+819,VIRGINIA,Bath,City unavailable
+820,VIRGINIA,Smyth,Seven Mile Ford
+821,VIRGINIA,Buckingham,Sprouses Corner
+822,VIRGINIA,Amelia,Amelia
+823,VIRGINIA,Stafford,"Marine Corps Base, Quantico"
+824,VIRGINIA,Richmond,Warsaw
+825,VIRGINIA,Goochland,Maidens
+826,VIRGINIA,Accomack,Painter
+827,VIRGINIA,Shenandoah,Middletown
+828,VIRGINIA,Albemarle,Charlotteville
+829,VIRGINIA,Goochland,Cedar Point
+830,VIRGINIA,Smyth,Chilhowie
+831,VIRGINIA,King William,Manquin
+832,VIRGINIA,Campbell,Altavista
+833,VIRGINIA,Northampton,Nassawadox
+834,VIRGINIA,Accomack,Locustville
+835,VIRGINIA,Northampton,Jamesville
+836,VIRGINIA,Shenandoah,Strasburg
+837,VIRGINIA,Fairfax,Fairfax Station
+838,VIRGINIA,Fairfax,Alexandria
+839,VIRGINIA,Louisa,Trevelians
+840,VIRGINIA,Middlesex,Urbanna
+841,VIRGINIA,Franklin,Ferrum
+842,VIRGINIA,Mecklenburg,Skipwith
+843,VIRGINIA,Rockbridge,California
+844,VIRGINIA,Wythe,Whytheville
+845,VIRGINIA,Campbell,Gladys
+846,VIRGINIA,Franklin,Wirtz
+847,VIRGINIA,Charlotte,Keysville
+848,VIRGINIA,Roanoke,Hollins
+849,VIRGINIA,Fairfax,City unavailable
+850,VIRGINIA,Accomack,Hallwood
+851,VIRGINIA,Prince William,Plains
+852,VIRGINIA,Rockbridge,Buena Vista
+853,VIRGINIA,Chesterfield,Richmond (Independent City)
+854,VIRGINIA,Augusta,Newport
+855,VIRGINIA,Wythe,Speedwell
+856,VIRGINIA,Surry,"Bacon's Castle"
+857,VIRGINIA,Prince William,Bristow
+858,VIRGINIA,Colonial Heights,Colonial Heights
+859,VIRGINIA,Nottoway,Blackstone
+860,VIRGINIA,Loudoun,Hillsboro
+861,VIRGINIA,Chesterfield,Ettrick
+862,VIRGINIA,Loudoun,Upperville
+863,VIRGINIA,Frederick,Whitehall
+864,VIRGINIA,Prince William,Manassas
+865,VIRGINIA,King And Queen,Newtown
+866,VIRGINIA,Fairfax,Langley
+867,VIRGINIA,Chesterfield,City unavailable
+868,VIRGINIA,Northampton,Bridgetown
+869,VIRGINIA,Wythe,Max Meadows
+870,VIRGINIA,Northumberland,Kilmarnock
+871,VIRGINIA,Gloucester,Capahosic
+872,VIRGINIA,Emporia,Emporia (Independent City)
+873,VIRGINIA,Montgomery,Kanodes Mill
+874,VIRGINIA,Giles,Pearisburg
+875,VIRGINIA,Pittsylvania,Chatham
+876,VIRGINIA,Louisa,Gordonville
+877,VIRGINIA,Fauquier,Hume
+878,VIRGINIA,Rappahannock,Sperryville
+879,VIRGINIA," Fauquier",
+880,VIRGINIA,Arlington,Fairfax
+881,VIRGINIA,Richmond,Richmond
+882,VIRGINIA,Buckingham,Saint Joy
+883,VIRGINIA,Gloucester,Zanoni
+884,VIRGINIA,Bedford,Bedford (Independent City)
+885,VIRGINIA,Henry,Bassett
+886,VIRGINIA,Rockbridge,Natural Bridge
+887,VIRGINIA,Radford,Radford (Independent City)
+888,VIRGINIA,Loudoun,Arcola
+889,VIRGINIA,Albemarle,Gordonsville
+890,VIRGINIA,Mecklenburg,Chase City
+891,VIRGINIA,Richmond,Roanoke (Independent City)
+892,VIRGINIA,Chesterfield,Chimney Corner
+893,VIRGINIA,Lee,Pennington Gap
+894,VIRGINIA,Madison,Madison Mills
+895,VIRGINIA,Madison,Etlan
+896,VIRGINIA,Westmoreland,Kinsale
+897,VIRGINIA,Lynchburg,Lynchburg (Independent city)
+898,VIRGINIA,Waynesboro,Waynesboro (Independent City)
+899,VIRGINIA,Charles City,Tettington
+900,VIRGINIA,Suffolk,SUffolk
+901,VIRGINIA,Lunenburg,Kenbridge
+902,VIRGINIA,Albemarle,Proffit
+903,VIRGINIA,Campbell,Spring Mills
+904,VIRGINIA,Nelson,Warminster
+905,VIRGINIA,Portsmouth,Portsmouth (Independent City)
+906,VIRGINIA,Albemarle,Greenwood--Afton
+907,VIRGINIA,Clarke,Stephenson
+908,VIRGINIA,Northampton,Cape Charles
+909,VIRGINIA,Pittsylvania,Oak Ridge
+910,VIRGINIA,Goochland,Oilville
+911,VIRGINIA,Nelson,Tyro
+912,VIRGINIA,Botetourt,Haymakertown
+913,VIRGINIA,Augusta,Sherando
+914,VIRGINIA,Halifax,Providence
+915,VIRGINIA,Page,Stanley
+916,VIRGINIA,Rockbridge,Lexington
+917,VIRGINIA,Botetourt,Gillmore Mills
+918,VIRGINIA,Rockingham,Broadway
+919,VIRGINIA,Campbell,Mansion
+920,VIRGINIA,Suffolk,Driver (Independent City)
+921,VIRGINIA,Bedford,Moneta
+922,VIRGINIA,Sussex,Stony Creek
+923,VIRGINIA,Buckingham,Diana Mills
+924,VIRGINIA,Greene,Amicus
+925,VIRGINIA,King William,Aylett
+926,VIRGINIA,Hampton,City unavailable
+927,VIRGINIA,Fauquier,Marshall
+928,VIRGINIA,Caroline,Hanover
+929,VIRGINIA,Mecklenburg,Clarksville
+930,VIRGINIA,Montgomery,Blacksburg
+931,VIRGINIA,Fairfax,Lorton
+932,VIRGINIA,Loudoun,Middleburg
+933,VIRGINIA,Orange,Barboursville
+934,VIRGINIA,Mathews,Gwynn
+935,VIRGINIA,King George,Owens
+936,VIRGINIA,Campbell,Brookneal
+937,VIRGINIA,Accomack,Chincoteague Island
+938,VIRGINIA,Mecklenburg,Clarkesville
+939,VIRGINIA,Salem,Salem (Independent CIty)
+940,VIRGINIA,Hanover,Coatesville
+941,VIRGINIA,Fauquier,Midland
+942,VIRGINIA,Buckingham,Arvonia
+943,VIRGINIA,Franklin,Moneta
+944,VIRGINIA,Amherst,Lowesville
+945,VIRGINIA,Montgomery,Merrimac
+946,VIRGINIA,Nelson,Lowesville
+947,VIRGINIA,Westmoreland,Tucker Hill
+948,VIRGINIA,Lancaster,White Stone
+949,VIRGINIA,Essex,Loretto
+950,VIRGINIA,Harrisonburg,Harrisonburg
+951,VIRGINIA,Henrico,Richmond
+952,VIRGINIA,Prince William,Minnieville
+953,VIRGINIA,Northampton,Cheapside
+954,VIRGINIA,Rockbridge,Glasgow
+955,VIRGINIA,Accomack,Sanford
+956,VIRGINIA,Greensville,Jarratt
+957,VIRGINIA,Augusta,Mint Spring
+958,VIRGINIA,Fairfax,Reston
+959,VIRGINIA,Augusta,Mossy Creek
+960,VIRGINIA,Culpeper,Rapidan
+961,VIRGINIA,Rockingham,Grottoes
+962,VIRGINIA,Fairfax,Great Falls
+963,VIRGINIA,Fairfax,Accotink
+964,VIRGINIA,Rockingham,McGaheysville
+965,VIRGINIA,Halifax,Brookneal
+966,VIRGINIA,Northumberland,Reedville
+967,VIRGINIA,Loudoun,Bloomfield
+968,VIRGINIA,Halifax,South Boston
+969,VIRGINIA,New Kent,Talleysville
+970,VIRGINIA,Rockingham,Elkton
+971,VIRGINIA,Dinwiddie,De Witt
+972,VIRGINIA,Surry,Gwaltney Corner
+973,VIRGINIA,Appomattox,Pamplin
+974,VIRGINIA,Hanover,Beaverdam
+975,VIRGINIA,Roanoke,Vinton
+976,VIRGINIA,Salem,Salem (Independent City)
+977,VIRGINIA,Westmoreland,Wakefield Corner
+978,VIRGINIA,King And Queen,St. Stevens Church
+979,VIRGINIA,Stafford,Harwood
+980,VIRGINIA,Fairfax,Vienna
+981,VIRGINIA,Orange,Somerset
+982,VIRGINIA,Hopewell,Hopewell (Independent City)
+983,VIRGINIA,Southampton,Sebrell
+984,VIRGINIA,Northampton,Wardtown
+985,VIRGINIA,Prince Edward,Hampden-Sydney
+986,VIRGINIA,Henrico,Laurel
+987,VIRGINIA,Madison,Luray
+988,VIRGINIA,Albemarle,Batesville
+989,VIRGINIA,Albemarle,Shadwell
+990,VIRGINIA,Prince William,City unavailable
+991,VIRGINIA,Augusta,Multiple
+992,VIRGINIA,Pittsylvania,Danville
+993,VIRGINIA,Mecklenburg,Castle Heights
+994,VIRGINIA,Lancaster,Lancaster
+995,VIRGINIA,Sussex,Littleton
+996,VIRGINIA,," Norfolk"
+997,VIRGINIA,Chesterfield,Chesterfield
+998,VIRGINIA,Warren,Front Royal
+999,VIRGINIA,Lunenburg,Lunenburg
+1000,VIRGINIA,Fredericksburg,Fredericksburg (Independent City)
+1001,VIRGINIA,Shenandoah,Forestville
+1002,VIRGINIA,Salem,Salem
+1003,VIRGINIA,Nelson,Norwood
+1004,VIRGINIA,Franklin,Snow Creek
+1005,VIRGINIA,Accomack,New Church
+1006,VIRGINIA,Tazewell,Richlands
+1007,VIRGINIA,Fairfax,Annandale
+1008,VIRGINIA,Northampton,Exmore
+1009,VIRGINIA,Prince William,Broad Run
+1010,VIRGINIA,Brunswick,Lawrenceville
+1011,VIRGINIA,Prince Edward,Rice
+1012,VIRGINIA,Henrico,Sandston
+1013,VIRGINIA,Henry,Martinsville
+1014,VIRGINIA,Arlington,Alexandria
+1015,VIRGINIA,Arlington,N/A
+1016,VIRGINIA,Covington,Covington
+1017,VIRGINIA," Fairfax",
+1018,VIRGINIA,Carroll,Meadows of Dan
+1019,VIRGINIA,Rappahannock,Boston
+1020,VIRGINIA,Charlotte,Randolph
+1021,VIRGINIA,Fauquier,Bristersburg
+1022,VIRGINIA,Middlesex,Topping
+1023,VIRGINIA,Rockbridge,Cornwall
+1024,VIRGINIA,Goochland,Crozier
+1025,VIRGINIA,Loudoun,Ashburn
+1026,VIRGINIA,Amelia,Farmville
+1027,VIRGINIA,Southampton,Drakes Corner
+1028,VIRGINIA,Nottoway,Burkeville
+1029,VIRGINIA,Augusta,Mount Solon
+1030,VIRGINIA,Bath,Bath
+1031,VIRGINIA,Wythe,Rural Retreat
